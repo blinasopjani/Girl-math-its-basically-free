@@ -1,0 +1,233 @@
+{
+ "generated": "2026-12-05",
+ "pipeline": {
+  "raw_rows": 6180,
+  "duplicates": 180,
+  "rejected": 195,
+  "loaded": 5805
+ },
+ "totals": {
+  "n": 5805.0,
+  "real_spend": 421438.58,
+  "girl_spend": 168504.55,
+  "pct_free": 64.7,
+  "shoppers": 250.0
+ },
+ "monthly": [
+  {
+   "month": "2026-01",
+   "purchases": 530,
+   "real_spend": 36173.98,
+   "girl_spend": 14386.09
+  },
+  {
+   "month": "2026-02",
+   "purchases": 468,
+   "real_spend": 35999.9,
+   "girl_spend": 16115.64
+  },
+  {
+   "month": "2026-03",
+   "purchases": 555,
+   "real_spend": 39880.67,
+   "girl_spend": 16792.55
+  },
+  {
+   "month": "2026-04",
+   "purchases": 509,
+   "real_spend": 39703.49,
+   "girl_spend": 16158.74
+  },
+  {
+   "month": "2026-05",
+   "purchases": 497,
+   "real_spend": 36739.98,
+   "girl_spend": 15382.86
+  },
+  {
+   "month": "2026-06",
+   "purchases": 526,
+   "real_spend": 38399.46,
+   "girl_spend": 15244.93
+  },
+  {
+   "month": "2026-07",
+   "purchases": 592,
+   "real_spend": 38823.66,
+   "girl_spend": 14505.24
+  },
+  {
+   "month": "2026-08",
+   "purchases": 542,
+   "real_spend": 38243.15,
+   "girl_spend": 15711.51
+  },
+  {
+   "month": "2026-09",
+   "purchases": 506,
+   "real_spend": 34462.97,
+   "girl_spend": 13967.96
+  },
+  {
+   "month": "2026-10",
+   "purchases": 533,
+   "real_spend": 41222.04,
+   "girl_spend": 13742.46
+  },
+  {
+   "month": "2026-11",
+   "purchases": 547,
+   "real_spend": 41789.28,
+   "girl_spend": 16496.57
+  }
+ ],
+ "category": [
+  {
+   "category": "clothes",
+   "purchases": 1305,
+   "real_spend": 121564.76,
+   "girl_spend": 60734.74,
+   "pct_free": 53.1
+  },
+  {
+   "category": "bags",
+   "purchases": 354,
+   "real_spend": 63641.99,
+   "girl_spend": 30784.42,
+   "pct_free": 55.6
+  },
+  {
+   "category": "tech",
+   "purchases": 397,
+   "real_spend": 54317.87,
+   "girl_spend": 18632.52,
+   "pct_free": 64.2
+  },
+  {
+   "category": "travel",
+   "purchases": 276,
+   "real_spend": 51678.68,
+   "girl_spend": 11016.37,
+   "pct_free": 76.8
+  },
+  {
+   "category": "beauty",
+   "purchases": 806,
+   "real_spend": 43027.47,
+   "girl_spend": 14710.75,
+   "pct_free": 69.5
+  },
+  {
+   "category": "dining",
+   "purchases": 620,
+   "real_spend": 35789.99,
+   "girl_spend": 21399.97,
+   "pct_free": 39.7
+  },
+  {
+   "category": "events",
+   "purchases": 392,
+   "real_spend": 35167.99,
+   "girl_spend": 6006.11,
+   "pct_free": 81.1
+  },
+  {
+   "category": "home",
+   "purchases": 489,
+   "real_spend": 11071.15,
+   "girl_spend": 3130.03,
+   "pct_free": 77.7
+  },
+  {
+   "category": "food_drink",
+   "purchases": 1166,
+   "real_spend": 5178.68,
+   "girl_spend": 2089.64,
+   "pct_free": 76.9
+  }
+ ],
+ "rules": [
+  {
+   "rule": "cost_per_use",
+   "purchases": 1786,
+   "real_spend": 152209.49
+  },
+  {
+   "rule": "sale_savings",
+   "purchases": 1364,
+   "real_spend": 124928.37
+  },
+  {
+   "rule": "split",
+   "purchases": 1151,
+   "real_spend": 25809.39
+  },
+  {
+   "rule": "cash",
+   "purchases": 1073,
+   "real_spend": 71308.87
+  },
+  {
+   "rule": "under_five",
+   "purchases": 779,
+   "real_spend": 1717.22
+  },
+  {
+   "rule": "gift_card",
+   "purchases": 534,
+   "real_spend": 38339.01
+  },
+  {
+   "rule": "return_income",
+   "purchases": 491,
+   "real_spend": 21109.56
+  },
+  {
+   "rule": "prepaid",
+   "purchases": 444,
+   "real_spend": 55801.65
+  },
+  {
+   "rule": "store_credit",
+   "purchases": 417,
+   "real_spend": 26622.46
+  }
+ ],
+ "payment": [
+  {
+   "payment": "card",
+   "purchases": 3337,
+   "real_spend": 229366.59
+  },
+  {
+   "payment": "cash",
+   "purchases": 1073,
+   "real_spend": 71308.87
+  },
+  {
+   "payment": "prepaid",
+   "purchases": 444,
+   "real_spend": 55801.65
+  },
+  {
+   "payment": "gift_card",
+   "purchases": 534,
+   "real_spend": 38339.01
+  },
+  {
+   "payment": "store_credit",
+   "purchases": 417,
+   "real_spend": 26622.46
+  }
+ ],
+ "rejected": [
+  {
+   "reason": "missing price",
+   "n": 129
+  },
+  {
+   "reason": "non-positive price",
+   "n": 66
+  }
+ ]
+}

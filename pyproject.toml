@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "girlmath"
+version = "1.0.0"
+description = "Girl Math: synthetic data, ETL pipeline, text classifier and a web app that decides if it was really free"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Blina Sopjani" }]
+requires-python = ">=3.10"
+dependencies = ["pandas>=2.2", "numpy>=1.26", "scikit-learn>=1.5", "joblib>=1.4"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

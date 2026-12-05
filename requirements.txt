@@ -1,0 +1,8 @@
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.5
+joblib>=1.4
+pytest>=8
+# for the notebook
+matplotlib>=3.8
+jupyter>=1.0
