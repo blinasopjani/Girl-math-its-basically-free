@@ -1,7 +1,7 @@
 # Girl Math
 
-[![CI](https://github.com/blinasopjani/girl-math-basically-free/actions/workflows/ci.yml/badge.svg)](https://github.com/blinasopjani/girl-math-basically-free/actions/workflows/ci.yml)
-[![Live demo](https://img.shields.io/badge/live%20demo-GitHub%20Pages-ff3d8b)](https://blinasopjani.github.io/girl-math-basically-free/)
+[![CI](https://github.com/blinasopjani/Girl-math-its-basically-free/actions/workflows/ci.yml/badge.svg)](https://github.com/blinasopjani/Girl-math-its-basically-free/actions/workflows/ci.yml)
+[![Live demo](https://img.shields.io/badge/live%20demo-GitHub%20Pages-ff3d8b)](https://blinasopjani.github.io/Girl-math-its-basically-free/)
 
 **Was it really free?** An end-to-end data project built around one joke: *"if it was on sale, I made money."*
 
@@ -9,7 +9,7 @@ It generates a synthetic dataset, cleans it through an ETL pipeline into a SQLit
 warehouse, trains a text classifier that recognises girl math excuses in plain
 language, and serves it in a web app where a receipt printer stamps the verdict.
 
-**Try it:** https://blinasopjani.github.io/girl-math-basically-free/
+**Try it:** https://blinasopjani.github.io/Girl-math-its-basically-free/
 
 **Headline finding:** across 5,805 simulated purchases, girl math makes **60% of real
 spending disappear** (€421k real vs €169k "girl math" spend), and 64.7% of purchases
